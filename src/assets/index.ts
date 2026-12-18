@@ -31,6 +31,7 @@ import d2g from "./d2g.png";
 import traiding from "./traiding.png";
 import toe from "./toe.png";
 import tfh from "./tfh.jpeg";
+import tsiskari from "./tsiskari.png";
 
 export {
   verde,
@@ -66,4 +67,5 @@ export {
   metaverse,
   traiding,
   tfh,
+  tsiskari,
 };

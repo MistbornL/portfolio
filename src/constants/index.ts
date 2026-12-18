@@ -28,6 +28,7 @@ import {
   skybound,
   verde,
   tfh,
+  tsiskari,
 } from "../assets";
 
 export const navLinks = [
@@ -199,6 +200,31 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: "Tsiskari",
+    description:
+      "TSISKARI is a live art auction platform for original paintings, drawings and photography by independent Georgian artists. Collectors bid in real time, with every bid public and timestamped, while artists list a work in minutes and set their own opening price and bid step. Payment is held safely until the buyer has the artwork in hand, and every sale comes with a certificate of authenticity.",
+    tags: [
+      {
+        name: "Next",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Node.js",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "live-auctions",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: tsiskari,
+    source_code_link: "https://tsiskariart.ge",
+  },
   {
     name: "Verde",
     description:

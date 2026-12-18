@@ -11,7 +11,7 @@ type Testimonial = {
   name: string;
   designation: string;
   company: string;
-  image: string;
+  image?: string;
 };
 
 type FeedbackCardProps = {
@@ -45,11 +45,24 @@ const FeedbackCard: React.FC<FeedbackCardProps> = ({
           </p>
         </div>
 
-        <img
-          src={image}
-          alt={`feedback_by-${name}`}
-          className="w-10 h-10 rounded-full object-cover"
-        />
+        {image ? (
+          <img
+            src={image}
+            alt={`feedback_by-${name}`}
+            className="w-10 h-10 rounded-full object-cover"
+          />
+        ) : (
+          <div
+            aria-hidden="true"
+            className="w-10 h-10 rounded-full bg-tertiary flex justify-center items-center text-white font-bold text-[14px]"
+          >
+            {name
+              .split(" ")
+              .map((part) => part[0])
+              .join("")
+              .slice(0, 2)}
+          </div>
+        )}
       </div>
     </div>
   </motion.div>

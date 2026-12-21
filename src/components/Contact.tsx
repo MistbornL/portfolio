@@ -6,6 +6,8 @@ import "react-toastify/dist/ReactToastify.css";
 
 import { styles } from "../style";
 import { EarthCanvas } from "./canvas";
+import CanvasErrorBoundary from "./canvas/CanvasErrorBoundary";
+import { canUseWebGL } from "../utils/webgl";
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
 
@@ -139,7 +141,11 @@ const Contact: React.FC = () => {
         variants={slideIn("right", "tween", 0.2, 1)}
         className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px]"
       >
-        <EarthCanvas />
+        {canUseWebGL() && (
+          <CanvasErrorBoundary>
+            <EarthCanvas />
+          </CanvasErrorBoundary>
+        )}
       </motion.div>
       <ToastContainer className="mt-20" />
     </div>

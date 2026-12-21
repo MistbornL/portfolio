@@ -2,6 +2,8 @@ import { motion } from "framer-motion";
 
 import { styles } from "../style";
 import { ComputersCanvas } from "./canvas";
+import CanvasErrorBoundary from "./canvas/CanvasErrorBoundary";
+import { canUseWebGL } from "../utils/webgl";
 
 const Hero = () => {
   return (
@@ -25,7 +27,11 @@ const Hero = () => {
         </div>
       </div>
 
-      <ComputersCanvas />
+      {canUseWebGL() && (
+        <CanvasErrorBoundary>
+          <ComputersCanvas />
+        </CanvasErrorBoundary>
+      )}
 
       <div className="absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center">
         <a href="#about">

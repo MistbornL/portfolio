@@ -13,7 +13,10 @@ const StarWrapper = (Component: ComponentType, idName: string) =>
         variants={staggerContainer(0, 0)} // You can adjust the parameters as needed
         initial="hidden"
         whileInView="show"
-        viewport={{ once: true, amount: 0.25 }}
+        // "some" starts the animation as soon as any part of the section is on
+        // screen. A fraction like 0.25 never triggers for sections taller than
+        // four screens (the projects list on a phone), so they stayed hidden.
+        viewport={{ once: true, amount: "some" }}
         className={`${styles.padding} max-w-7xl mx-auto relative z-0`}
       >
         <span className="hash-span" id={idName}>

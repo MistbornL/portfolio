@@ -287,7 +287,7 @@ const projects = [
       },
     ],
     image: traiding,
-    source_code_link: "https://github.com/MistbornL/trading",
+    source_code_link: "https://trading-sooty.vercel.app",
   },
   {
     name: "Tic Tac Toe",

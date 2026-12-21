@@ -326,7 +326,7 @@ const projects = [
       },
     ],
     image: d2g,
-    source_code_link: "https://github.com/MistbornL/broproj",
+    source_code_link: "https://broproj.vercel.app",
   },
   {
     name: "Misty",

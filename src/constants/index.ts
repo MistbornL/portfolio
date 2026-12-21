@@ -29,7 +29,6 @@ import {
   toe,
   skybound,
   verde,
-  tfh,
 } from "../assets";
 
 export const navLinks = [
@@ -153,7 +152,7 @@ const experiences = [
     company_name: "Scandiweb",
     icon: scandiweb,
     iconBg: "#383E56",
-    date: "Sep 2022 - Jan 2022",
+    date: "Sep 2022 - Jan 2023",
     points: [
       "Developing and maintaining web applications using React.js and other related technologies.",
       "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
@@ -175,9 +174,9 @@ const experiences = [
     ],
   },
   {
-    title: "Retool JS developer",
-    company_name: "Tools For Humanity",
-    icon: tfh,
+    title: "Retool JS Developer",
+    company_name: "Fintech company",
+    icon: web,
     iconBg: "#383E56",
     date: "Jan 2024 - Present",
     points: [
@@ -195,8 +194,6 @@ const testimonials = [
     name: "Giga Paitchadze",
     designation: "IT Project Manager",
     company: "Fintech",
-    image:
-      "https://media.licdn.com/dms/image/D4D03AQGEpfJA0tIltg/profile-displayphoto-shrink_200_200/0/1688672129694?e=1698883200&v=beta&t=ankkmXyDethgPXPAncFKOH2tRkLC61jEEkbw_6J7R-4",
   },
 ];
 
@@ -342,7 +339,7 @@ const projects = [
       },
     ],
     image: traiding,
-    source_code_link: "https://github.com/MistbornL/trading",
+    source_code_link: "https://trading-sooty.vercel.app",
   },
   {
     name: "Tic Tac Toe",
@@ -381,7 +378,7 @@ const projects = [
       },
     ],
     image: d2g,
-    source_code_link: "https://github.com/MistbornL/broproj",
+    source_code_link: "https://broproj.vercel.app",
   },
   {
     name: "Misty",

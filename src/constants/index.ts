@@ -1,4 +1,6 @@
 import {
+  tsiskari,
+  ceiling,
   mobile,
   backend,
   creator,
@@ -199,6 +201,56 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: "Tsiskari",
+    description:
+      "TSISKARI is a full-stack live art auction platform for original paintings, drawings and photography by independent Georgian artists. Collectors bid in real time, with every bid public and timestamped, while artists list a work in minutes and set their own opening price and bid step. Payment is held safely until the buyer has the artwork in hand, and every sale comes with a certificate of authenticity.",
+    tags: [
+      {
+        name: "full-stack",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Next",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Node.js",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: tsiskari,
+    source_code_link: "https://tsiskariart.ge",
+  },
+  {
+    name: "Stretch Ceiling",
+    description:
+      "A website for a stretch ceiling installer in Tbilisi, in Georgian, English and Russian. Visitors can design their ceiling in an interactive visualizer by picking the finish, colour and light temperature, and book a free measurement through WhatsApp. Each language is pre-rendered to static HTML with its own SEO tags and sitemap.",
+    tags: [
+      {
+        name: "React",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "TS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "motion",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Shadcn",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: ceiling,
+    source_code_link: "https://ceeling.vercel.app",
+  },
   {
     name: "Verde",
     description:

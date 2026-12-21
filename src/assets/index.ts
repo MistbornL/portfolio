@@ -1,6 +1,6 @@
 import logo from "./logo.svg";
-import tsiskari from "./tsiskari.png";
-import ceiling from "./ceiling.png";
+import tsiskari from "./tsiskari.webp";
+import ceiling from "./ceiling.webp";
 import backend from "./backend.png";
 import creator from "./creator.png";
 import mobile from "./mobile.png";
@@ -8,7 +8,7 @@ import web from "./web.png";
 import github from "./github.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
-import social from "./social.png";
+import social from "./social.webp";
 import css from "./tech/css.png";
 import docker from "./tech/docker.png";
 import figma from "./tech/figma.png";
@@ -22,16 +22,16 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
-import verde from "../assets/verde.png";
+import verde from "./verde.webp";
 import aqtra from "./company/aqtra.png";
 import scandiweb from "./company/scandiweb.png";
 import mima from "./company/mima.jpeg";
 import itransition from "./company/itransition.jpeg";
-import skybound from "./skybound.png";
-import metaverse from "./metaverse.png";
-import d2g from "./d2g.png";
-import traiding from "./traiding.png";
-import toe from "./toe.png";
+import skybound from "./skybound.webp";
+import metaverse from "./metaverse.webp";
+import d2g from "./d2g.webp";
+import traiding from "./traiding.webp";
+import toe from "./toe.webp";
 
 export {
   tsiskari,

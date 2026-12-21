@@ -1,4 +1,6 @@
 import logo from "./logo.svg";
+import tsiskari from "./tsiskari.png";
+import ceiling from "./ceiling.png";
 import backend from "./backend.png";
 import creator from "./creator.png";
 import mobile from "./mobile.png";
@@ -31,9 +33,10 @@ import d2g from "./d2g.png";
 import traiding from "./traiding.png";
 import toe from "./toe.png";
 import tfh from "./tfh.jpeg";
-import tsiskari from "./tsiskari.png";
 
 export {
+  tsiskari,
+  ceiling,
   verde,
   toe,
   skybound,
@@ -67,5 +70,4 @@ export {
   metaverse,
   traiding,
   tfh,
-  tsiskari,
 };
